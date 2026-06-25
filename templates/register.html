@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">        
+<head>
+    <title>Register</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Colo Shop Template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" type="text/css" media='screen' href="main.css">
+   
+    <script src='main.js'></script>
+</head>
+<body>
+    <form action="" method="post">
+{% csrf_token %}
+<input type="text" name="first_name" placeholder="First Name">
+<input type="text" name="last_name" placeholder="Last Name">
+<input type="text" name="username" placeholder="Username">
+<input type="email" name="email" placeholder="Email">
+<input type="password" name="password" placeholder="Password">
+<input type="submit" value="Register">
+
+
+</form>
+<h3>{% for message in messages %}{{ message }}{% endfor %}</h3>
+</body>
+</html>
